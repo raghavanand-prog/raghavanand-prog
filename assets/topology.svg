@@ -102,9 +102,9 @@
 <circle cx="490.9" cy="121.9" r="13.1" fill="none" stroke="#737373"><animate attributeName="r" from="13.1" to="25.1" dur="2.2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" from=".8" to="0" dur="2.2s" begin="0.4s" repeatCount="indefinite"/></circle>
 <a href="https://github.com/raghavanand-prog/eci-website"><circle cx="490.9" cy="121.9" r="13.1" fill="#121212" stroke="#737373" stroke-width="2"/><circle cx="490.9" cy="121.9" r="5.9" fill="#737373"/></a>
 <text x="490.9" y="102.8" text-anchor="middle" font-size="11" fill="#d4d4d4">eci-website</text>
-<circle cx="544.4" cy="138.9" r="11.2" fill="none" stroke="#737373"><animate attributeName="r" from="11.2" to="23.2" dur="2.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" from=".8" to="0" dur="2.2s" begin="0.8s" repeatCount="indefinite"/></circle>
-<a href="https://github.com/raghavanand-prog/portfolio"><circle cx="544.4" cy="138.9" r="11.2" fill="#121212" stroke="#737373" stroke-width="2"/><circle cx="544.4" cy="138.9" r="5.0" fill="#737373"/></a>
-<text x="544.4" y="121.8" text-anchor="middle" font-size="11" fill="#d4d4d4">portfolio</text>
+<circle cx="544.4" cy="138.9" r="11.5" fill="none" stroke="#737373"><animate attributeName="r" from="11.5" to="23.5" dur="2.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" from=".8" to="0" dur="2.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<a href="https://github.com/raghavanand-prog/portfolio"><circle cx="544.4" cy="138.9" r="11.5" fill="#121212" stroke="#737373" stroke-width="2"/><circle cx="544.4" cy="138.9" r="5.2" fill="#737373"/></a>
+<text x="544.4" y="121.4" text-anchor="middle" font-size="11" fill="#d4d4d4">portfolio</text>
 <circle cx="584.2" cy="165.0" r="7.9" fill="none" stroke="#737373"><animate attributeName="r" from="7.9" to="19.9" dur="2.2s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" from=".8" to="0" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></circle>
 <a href="https://github.com/raghavanand-prog/posters"><circle cx="584.2" cy="165.0" r="7.9" fill="#121212" stroke="#737373" stroke-width="2"/><circle cx="584.2" cy="165.0" r="3.6" fill="#737373"/></a>
 <text x="584.2" y="151.1" text-anchor="middle" font-size="11" fill="#d4d4d4">posters</text>
